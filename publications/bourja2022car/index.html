@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+
+
+
+
+
+
+
+
+
+
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning — Hamza Mekhzoum</title>
+<meta name="description" content="We fine-tuned a pretrained network to recognize a car’s make and model, reaching 90% accuracy on the Stanford Cars test set.">
+<meta name="author" content="Hamza Mekhzoum">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+<link rel="canonical" href="https://mekhzoum.github.io/publications/bourja2022car/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
+<link rel="icon" href="/assets/favicon.png" sizes="96x96" type="image/png">
+<link rel="preload" href="/assets/type/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hamza Mekhzoum">
+<meta property="og:title" content="End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning — Hamza Mekhzoum">
+<meta property="og:description" content="We fine-tuned a pretrained network to recognize a car’s make and model, reaching 90% accuracy on the Stanford Cars test set.">
+<meta property="og:url" content="https://mekhzoum.github.io/publications/bourja2022car/">
+<meta property="og:image" content="https://mekhzoum.github.io/assets/img/publication_preview/car.webp">
+<meta property="og:image:width" content="1250">
+<meta property="og:image:height" content="981">
+<meta property="og:image:alt" content="Accuracy and parameter-count comparison for EfficientNet and related architectures">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning — Hamza Mekhzoum">
+<meta name="twitter:description" content="We fine-tuned a pretrained network to recognize a car’s make and model, reaching 90% accuracy on the Stanford Cars test set.">
+<meta name="twitter:image" content="https://mekhzoum.github.io/assets/img/publication_preview/car.webp">
+<meta name="twitter:image:alt" content="Accuracy and parameter-count comparison for EfficientNet and related architectures">
+
+  
+  
+
+
+
+
+  
+  
+  
+  
+  
+<meta name="citation_title" content="End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning">
+<meta name="citation_author" content="Bourja, Omar">
+<meta name="citation_author" content="Maach, Abdelilah">
+<meta name="citation_author" content="Zannouti, Zineb">
+<meta name="citation_author" content="Derrouz, Hatim">
+<meta name="citation_author" content="Mekhzoum, Hamza">
+<meta name="citation_author" content="Ait Abdelali, Hamd">
+<meta name="citation_author" content="Oulad Haj Thami, Rachid">
+<meta name="citation_author" content="Bourzeix, François">
+<meta name="citation_publication_date" content="2022">
+<meta name="citation_journal_title" content="International Journal of Advanced Computer Science and Applications">
+<meta name="citation_volume" content="13">
+<meta name="citation_issue" content="5">
+<meta name="citation_firstpage" content="994">
+<meta name="citation_lastpage" content="1001">
+<meta name="citation_issn" content="2158-107X">
+<meta name="citation_publisher" content="The Science and Information Organization">
+<meta name="citation_doi" content="10.14569/IJACSA.2022.01305111">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://mekhzoum.github.io/publications/bourja2022car/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning",
+  "name": "End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning",
+  "url": "https://mekhzoum.github.io/publications/bourja2022car/",
+  "image": "https://mekhzoum.github.io/assets/img/publication_preview/car.webp",
+  "datePublished": "2022",
+  "abstract": "Recently, Morocco has started to invest in IoT systems to transform our cities into smart cities that will promote economic growth and make life easier for citizens. One of the most vital additions is intelligent transportation systems, which represent the foundation of a smart city. However, the problem often faced in such systems is the recognition of entities, in our case, car makes and models. This paper proposes an approach that identifies makes and models for cars using transfer learning and a workflow that first enhances image quality and quantity by data augmentation and then feeds the newly generated data into a deep learning model with a scaling feature—that is, compound scaling. In addition, we developed a web interface using the Flask API to make real-time predictions. The results obtained were 80% accuracy, fine-tuning it to an accuracy rate of 90% on unseen data. Our framework is trained on the commonly used Stanford Cars dataset.",
+  "author": [
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Omar Bourja",
+        "givenName": "Omar",
+        "familyName": "Bourja"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Abdelilah Maach",
+        "givenName": "Abdelilah",
+        "familyName": "Maach"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Zineb Zannouti",
+        "givenName": "Zineb",
+        "familyName": "Zannouti"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hatim Derrouz",
+        "givenName": "Hatim",
+        "familyName": "Derrouz"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hamza Mekhzoum",
+        "givenName": "Hamza",
+        "familyName": "Mekhzoum"
+        , "@id": "https://mekhzoum.github.io/#person", "sameAs": "https://orcid.org/0000-0003-4499-9306"
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hamd Ait Abdelali",
+        "givenName": "Hamd",
+        "familyName": "Ait Abdelali"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Rachid Oulad Haj Thami",
+        "givenName": "Rachid",
+        "familyName": "Oulad Haj Thami"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "François Bourzeix",
+        "givenName": "François",
+        "familyName": "Bourzeix"
+        
+      }
+    
+  ],
+  "identifier": "https://doi.org/10.14569/IJACSA.2022.01305111",
+  "sameAs": "https://doi.org/10.14569/IJACSA.2022.01305111",
+  "publisher": {"@type": "Organization", "name": "The Science and Information Organization"}
+}
+</script>
+
+</head>
+  <body>
+    <a class="skip-link" href="#content" tabindex="0">Skip to content</a>
+    
+      <div class="site-layout interior">
+        <header class="section-rail rail">
+          <a class="site-name" href="/" aria-label="Hamza Mekhzoum, home">Hamza Mekhzoum</a>
+          <nav class="site-nav" aria-label="Primary navigation">
+  <a href="/publications/" aria-current="location">Publications</a>
+  <a href="/news/">Conferences &amp; awards</a>
+  <a href="mailto:hamza.mekhzoum@vub.be">Email<span class="print-only"> · hamza.mekhzoum@vub.be</span></a>
+</nav>
+
+        </header>
+        <main class="column" id="content" tabindex="-1">
+
+<article class="publication-page">
+  <header class="publication-hero">
+    <p class="eyebrow">2022 · Journal article</p>
+    <h1>End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning</h1>
+    
+
+  <p class="authors">Omar Bourja, Abdelilah Maach, Zineb Zannouti, Hatim Derrouz, Hamza Mekhzoum, Hamd Ait Abdelali, Rachid Oulad Haj Thami, François Bourzeix</p>
+
+
+    <p class="venue">IJACSA · 13(5) · 994–1001</p>
+    
+    
+
+
+
+
+  <nav class="resource-links" aria-label="Resources for End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning"><a href="https://doi.org/10.14569/IJACSA.2022.01305111" aria-label="DOI for End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning">DOI</a>
+  
+  
+  
+    
+      
+      
+      <a href="https://thesai.org/Downloads/Volume13No5/Paper_111-End_to_End_Car_Make_and_Model_Classification_using_Compound_Scaling.pdf" aria-label="PDF for End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning">PDF</a>
+    
+    <a href="#citation-heading" aria-label="Cite End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning">Cite</a></nav>
+
+
+  </header>
+
+  <div class="publication-body">
+    <section aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <p>Recently, Morocco has started to invest in IoT systems to transform our cities into smart cities that will promote economic growth and make life easier for citizens. One of the most vital additions is intelligent transportation systems, which represent the foundation of a smart city. However, the problem often faced in such systems is the recognition of entities, in our case, car makes and models. This paper proposes an approach that identifies makes and models for cars using transfer learning and a workflow that first enhances image quality and quantity by data augmentation and then feeds the newly generated data into a deep learning model with a scaling feature—that is, compound scaling. In addition, we developed a web interface using the Flask API to make real-time predictions. The results obtained were 80% accuracy, fine-tuning it to an accuracy rate of 90% on unseen data. Our framework is trained on the commonly used Stanford Cars dataset.</p>
+    </section>
+
+    
+      <figure class="publication-figure">
+        
+          <img
+            src="/assets/img/publication_preview/car-480.webp"
+            srcset="/assets/img/publication_preview/car-480.webp 480w, /assets/img/publication_preview/car-640.webp 640w, /assets/img/publication_preview/car-800.webp 800w, /assets/img/publication_preview/car.webp 1250w"
+            sizes="(max-width: 43rem) min(calc(100vw - 2rem), 38.25rem), (max-width: 65rem) 57vw, 38.25rem"
+            width="1250"
+            height="981"
+            alt="Accuracy and parameter-count comparison for EfficientNet and related architectures"
+          >
+        
+        <figcaption>Accuracy–parameter trade-offs motivating compound model scaling.</figcaption>
+      </figure>
+    
+
+    <section class="publication-citation" aria-labelledby="citation-heading">
+      <h2 id="citation-heading">Citation</h2>
+      <div class="formatted-citation"><span id="bourja2022car">Bourja, O., Maach, A., Zannouti, Z., Derrouz, H., Mekhzoum, H., Ait Abdelali, H., Oulad Haj Thami, R., &amp; Bourzeix, F. (2022). End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning. <i>International Journal of Advanced Computer Science and Applications</i>, <i>13</i>(5), 994–1001. https://doi.org/10.14569/IJACSA.2022.01305111</span></div>
+      
+        <details class="bibtex-details">
+          <summary>BibTeX</summary>
+          <pre><code>@article{bourja2022car,
+  author = {Bourja, Omar and Maach, Abdelilah and Zannouti, Zineb and Derrouz, Hatim and Mekhzoum, Hamza and Ait Abdelali, Hamd and Oulad Haj Thami, Rachid and Bourzeix, François},
+  title = {End-to-End Car Make and Model Classification using Compound Scaling and Transfer Learning},
+  journal = {International Journal of Advanced Computer Science and Applications},
+  volume = {13},
+  number = {5},
+  pages = {994--1001},
+  year = {2022},
+  month = may,
+  publisher = {The Science and Information Organization},
+  issn = {2158-107X},
+  doi = {10.14569/IJACSA.2022.01305111},
+  url = {https://doi.org/10.14569/IJACSA.2022.01305111}
+}
+</code></pre>
+        </details>
+      
+    </section>
+  </div>
+</article>
+</main>
+      </div>
+    
+  </body>
+</html>

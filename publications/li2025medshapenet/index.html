@@ -1,0 +1,2080 @@
+<!doctype html>
+<html lang="en">
+  <head>
+
+
+
+
+
+
+
+
+
+
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision — Hamza Mekhzoum</title>
+<meta name="description" content="We brought together 23 datasets in a public collection of more than 100,000 annotated 3D shapes of anatomy and surgical instruments.">
+<meta name="author" content="Hamza Mekhzoum">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+<link rel="canonical" href="https://mekhzoum.github.io/publications/li2025medshapenet/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
+<link rel="icon" href="/assets/favicon.png" sizes="96x96" type="image/png">
+<link rel="preload" href="/assets/type/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hamza Mekhzoum">
+<meta property="og:title" content="MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision — Hamza Mekhzoum">
+<meta property="og:description" content="We brought together 23 datasets in a public collection of more than 100,000 annotated 3D shapes of anatomy and surgical instruments.">
+<meta property="og:url" content="https://mekhzoum.github.io/publications/li2025medshapenet/">
+<meta property="og:image" content="https://mekhzoum.github.io/assets/img/publication_preview/medshapnet.webp">
+<meta property="og:image:width" content="818">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Examples of anatomical shape categories represented in MedShapeNet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision — Hamza Mekhzoum">
+<meta name="twitter:description" content="We brought together 23 datasets in a public collection of more than 100,000 annotated 3D shapes of anatomy and surgical instruments.">
+<meta name="twitter:image" content="https://mekhzoum.github.io/assets/img/publication_preview/medshapnet.webp">
+<meta name="twitter:image:alt" content="Examples of anatomical shape categories represented in MedShapeNet">
+
+  
+  <meta property="article:published_time" content="2024-12-30">
+
+
+
+
+  
+  
+  
+  
+  
+<meta name="citation_title" content="MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">
+<meta name="citation_author" content="Li, Jianning">
+<meta name="citation_author" content="Zhou, Zongwei">
+<meta name="citation_author" content="Yang, Jiancheng">
+<meta name="citation_author" content="Pepe, Antonio">
+<meta name="citation_author" content="Gsaxner, Christina">
+<meta name="citation_author" content="Luijten, Gijs">
+<meta name="citation_author" content="Qu, Chongyu">
+<meta name="citation_author" content="Zhang, Tiezheng">
+<meta name="citation_author" content="Chen, Xiaoxi">
+<meta name="citation_author" content="Li, Wenxuan">
+<meta name="citation_author" content="Wodzinski, Marek">
+<meta name="citation_author" content="Friedrich, Paul">
+<meta name="citation_author" content="Xie, Kangxian">
+<meta name="citation_author" content="Jin, Yuan">
+<meta name="citation_author" content="Ambigapathy, Narmada">
+<meta name="citation_author" content="Nasca, Enrico">
+<meta name="citation_author" content="Solak, Naida">
+<meta name="citation_author" content="Melito, Gian Marco">
+<meta name="citation_author" content="Vu, Viet Duc">
+<meta name="citation_author" content="Memon, Afaque R.">
+<meta name="citation_author" content="Schlachta, Christopher">
+<meta name="citation_author" content="De Ribaupierre, Sandrine">
+<meta name="citation_author" content="Patel, Rajnikant">
+<meta name="citation_author" content="Eagleson, Roy">
+<meta name="citation_author" content="Chen, Xiaojun">
+<meta name="citation_author" content="Mächler, Heinrich">
+<meta name="citation_author" content="Kirschke, Jan Stefan">
+<meta name="citation_author" content="de la Rosa, Ezequiel">
+<meta name="citation_author" content="Christ, Patrick Ferdinand">
+<meta name="citation_author" content="Li, Hongwei Bran">
+<meta name="citation_author" content="Ellis, David G.">
+<meta name="citation_author" content="Aizenberg, Michele R.">
+<meta name="citation_author" content="Gatidis, Sergios">
+<meta name="citation_author" content="Küstner, Thomas">
+<meta name="citation_author" content="Shusharina, Nadya">
+<meta name="citation_author" content="Heller, Nicholas">
+<meta name="citation_author" content="Andrearczyk, Vincent">
+<meta name="citation_author" content="Depeursinge, Adrien">
+<meta name="citation_author" content="Hatt, Mathieu">
+<meta name="citation_author" content="Sekuboyina, Anjany">
+<meta name="citation_author" content="Löffler, Maximilian T.">
+<meta name="citation_author" content="Liebl, Hans">
+<meta name="citation_author" content="Dorent, Reuben">
+<meta name="citation_author" content="Vercauteren, Tom">
+<meta name="citation_author" content="Shapey, Jonathan">
+<meta name="citation_author" content="Kujawa, Aaron">
+<meta name="citation_author" content="Cornelissen, Stefan">
+<meta name="citation_author" content="Langenhuizen, Patrick">
+<meta name="citation_author" content="Ben-Hamadou, Achraf">
+<meta name="citation_author" content="Rekik, Ahmed">
+<meta name="citation_author" content="Pujades, Sergi">
+<meta name="citation_author" content="Boyer, Edmond">
+<meta name="citation_author" content="Bolelli, Federico">
+<meta name="citation_author" content="Grana, Costantino">
+<meta name="citation_author" content="Lumetti, Luca">
+<meta name="citation_author" content="Salehi, Hamidreza">
+<meta name="citation_author" content="Ma, Jun">
+<meta name="citation_author" content="Zhang, Yao">
+<meta name="citation_author" content="Gharleghi, Ramtin">
+<meta name="citation_author" content="Beier, Susann">
+<meta name="citation_author" content="Sowmya, Arcot">
+<meta name="citation_author" content="Garza-Villarreal, Eduardo A.">
+<meta name="citation_author" content="Balducci, Thania">
+<meta name="citation_author" content="Angeles-Valdez, Diego">
+<meta name="citation_author" content="Souza, Roberto">
+<meta name="citation_author" content="Rittner, Leticia">
+<meta name="citation_author" content="Frayne, Richard">
+<meta name="citation_author" content="Ji, Yuanfeng">
+<meta name="citation_author" content="Ferrari, Vincenzo">
+<meta name="citation_author" content="Chatterjee, Soumick">
+<meta name="citation_author" content="Dubost, Florian">
+<meta name="citation_author" content="Schreiber, Stefanie">
+<meta name="citation_author" content="Mattern, Hendrik">
+<meta name="citation_author" content="Speck, Oliver">
+<meta name="citation_author" content="Haehn, Daniel">
+<meta name="citation_author" content="John, Christoph">
+<meta name="citation_author" content="Nürnberger, Andreas">
+<meta name="citation_author" content="Pedrosa, João">
+<meta name="citation_author" content="Ferreira, Carlos">
+<meta name="citation_author" content="Aresta, Guilherme">
+<meta name="citation_author" content="Cunha, António">
+<meta name="citation_author" content="Campilho, Aurélio">
+<meta name="citation_author" content="Suter, Yannick">
+<meta name="citation_author" content="Garcia, Jose">
+<meta name="citation_author" content="Lalande, Alain">
+<meta name="citation_author" content="Vandenbossche, Vicky">
+<meta name="citation_author" content="Van Oevelen, Aline">
+<meta name="citation_author" content="Duquesne, Kate">
+<meta name="citation_author" content="Mekhzoum, Hamza">
+<meta name="citation_author" content="Vandemeulebroucke, Jef">
+<meta name="citation_author" content="Audenaert, Emmanuel">
+<meta name="citation_author" content="Krebs, Claudia">
+<meta name="citation_author" content="van Leeuwen, Timo">
+<meta name="citation_author" content="Vereecke, Evie">
+<meta name="citation_author" content="Heidemeyer, Hauke">
+<meta name="citation_author" content="Röhrig, Rainer">
+<meta name="citation_author" content="Hölzle, Frank">
+<meta name="citation_author" content="Badeli, Vahid">
+<meta name="citation_author" content="Krieger, Kathrin">
+<meta name="citation_author" content="Gunzer, Matthias">
+<meta name="citation_author" content="Chen, Jianxu">
+<meta name="citation_author" content="van Meegdenburg, Timo">
+<meta name="citation_author" content="Dada, Amin">
+<meta name="citation_author" content="Balzer, Miriam">
+<meta name="citation_author" content="Fragemann, Jana">
+<meta name="citation_author" content="Jonske, Frederic">
+<meta name="citation_author" content="Rempe, Moritz">
+<meta name="citation_author" content="Malorodov, Stanislav">
+<meta name="citation_author" content="Bahnsen, Fin H.">
+<meta name="citation_author" content="Seibold, Constantin">
+<meta name="citation_author" content="Jaus, Alexander">
+<meta name="citation_author" content="Marinov, Zdravko">
+<meta name="citation_author" content="Jaeger, Paul F.">
+<meta name="citation_author" content="Stiefelhagen, Rainer">
+<meta name="citation_author" content="Santos, Ana Sofia">
+<meta name="citation_author" content="Lindo, Mariana">
+<meta name="citation_author" content="Ferreira, André">
+<meta name="citation_author" content="Alves, Victor">
+<meta name="citation_author" content="Kamp, Michael">
+<meta name="citation_author" content="Abourayya, Amr">
+<meta name="citation_author" content="Nensa, Felix">
+<meta name="citation_author" content="Hörst, Fabian">
+<meta name="citation_author" content="Brehmer, Alexander">
+<meta name="citation_author" content="Heine, Lukas">
+<meta name="citation_author" content="Hanusrichter, Yannik">
+<meta name="citation_author" content="Weßling, Martin">
+<meta name="citation_author" content="Dudda, Marcel">
+<meta name="citation_author" content="Podleska, Lars E.">
+<meta name="citation_author" content="Fink, Matthias A.">
+<meta name="citation_author" content="Keyl, Julius">
+<meta name="citation_author" content="Tserpes, Konstantinos">
+<meta name="citation_author" content="Kim, Moon-Sung">
+<meta name="citation_author" content="Elhabian, Shireen">
+<meta name="citation_author" content="Lamecker, Hans">
+<meta name="citation_author" content="Zukić, Dženan">
+<meta name="citation_author" content="Paniagua, Beatriz">
+<meta name="citation_author" content="Wachinger, Christian">
+<meta name="citation_author" content="Urschler, Martin">
+<meta name="citation_author" content="Duong, Luc">
+<meta name="citation_author" content="Wasserthal, Jakob">
+<meta name="citation_author" content="Hoyer, Peter F.">
+<meta name="citation_author" content="Basu, Oliver">
+<meta name="citation_author" content="Maal, Thomas">
+<meta name="citation_author" content="Witjes, Max J. H.">
+<meta name="citation_author" content="Schiele, Gregor">
+<meta name="citation_author" content="Chang, Ti-chiun">
+<meta name="citation_author" content="Ahmadi, Seyed-Ahmad">
+<meta name="citation_author" content="Luo, Ping">
+<meta name="citation_author" content="Menze, Bjoern">
+<meta name="citation_author" content="Reyes, Mauricio">
+<meta name="citation_author" content="Deserno, Thomas M.">
+<meta name="citation_author" content="Davatzikos, Christos">
+<meta name="citation_author" content="Puladi, Behrus">
+<meta name="citation_author" content="Fua, Pascal">
+<meta name="citation_author" content="Yuille, Alan L.">
+<meta name="citation_author" content="Kleesiek, Jens">
+<meta name="citation_author" content="Egger, Jan">
+<meta name="citation_publication_date" content="2025/02/25">
+<meta name="citation_journal_title" content="Biomedical Engineering / Biomedizinische Technik">
+<meta name="citation_volume" content="70">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="71">
+<meta name="citation_lastpage" content="90">
+<meta name="citation_issn" content="1862-278X">
+<meta name="citation_publisher" content="De Gruyter">
+<meta name="citation_doi" content="10.1515/bmt-2024-0396">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://mekhzoum.github.io/publications/li2025medshapenet/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision",
+  "name": "MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision",
+  "url": "https://mekhzoum.github.io/publications/li2025medshapenet/",
+  "image": "https://mekhzoum.github.io/assets/img/publication_preview/medshapnet.webp",
+  "datePublished": "2024-12-30",
+  "abstract": "The shape is commonly used to describe the objects. State-of-the-art algorithms in medical imaging are predominantly diverging from computer vision, where voxel grids, meshes, point clouds, and implicit surface models are used. This is seen from the growing popularity of ShapeNet (51,300 models) and Princeton ModelNet (127,915 models). However, a large collection of anatomical shapes (e.g., bones, organs, vessels) and 3D models of surgical instruments is missing. We present MedShapeNet to translate data-driven vision algorithms to medical applications and to adapt state-of-the-art vision algorithms to medical problems. As a unique feature, we directly model the majority of shapes on the imaging data of real patients. We present use cases in classifying brain tumors, skull reconstructions, multi-class anatomy completion, education, and 3D printing. By now, MedShapeNet includes 23 datasets with more than 100,000 shapes that are paired with annotations (ground truth). Our data is freely accessible via a web interface and a Python application programming interface and can be used for discriminative, reconstructive, and variational benchmarks as well as various applications in virtual, augmented, or mixed reality, and 3D printing. MedShapeNet contains medical shapes from anatomy and surgical instruments and will continue to collect data for benchmarks and applications.",
+  "author": [
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jianning Li",
+        "givenName": "Jianning",
+        "familyName": "Li"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Zongwei Zhou",
+        "givenName": "Zongwei",
+        "familyName": "Zhou"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jiancheng Yang",
+        "givenName": "Jiancheng",
+        "familyName": "Yang"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Antonio Pepe",
+        "givenName": "Antonio",
+        "familyName": "Pepe"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Christina Gsaxner",
+        "givenName": "Christina",
+        "familyName": "Gsaxner"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Gijs Luijten",
+        "givenName": "Gijs",
+        "familyName": "Luijten"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Chongyu Qu",
+        "givenName": "Chongyu",
+        "familyName": "Qu"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Tiezheng Zhang",
+        "givenName": "Tiezheng",
+        "familyName": "Zhang"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Xiaoxi Chen",
+        "givenName": "Xiaoxi",
+        "familyName": "Chen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Wenxuan Li",
+        "givenName": "Wenxuan",
+        "familyName": "Li"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Marek Wodzinski",
+        "givenName": "Marek",
+        "familyName": "Wodzinski"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Paul Friedrich",
+        "givenName": "Paul",
+        "familyName": "Friedrich"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Kangxian Xie",
+        "givenName": "Kangxian",
+        "familyName": "Xie"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Yuan Jin",
+        "givenName": "Yuan",
+        "familyName": "Jin"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Narmada Ambigapathy",
+        "givenName": "Narmada",
+        "familyName": "Ambigapathy"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Enrico Nasca",
+        "givenName": "Enrico",
+        "familyName": "Nasca"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Naida Solak",
+        "givenName": "Naida",
+        "familyName": "Solak"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Gian Marco Melito",
+        "givenName": "Gian Marco",
+        "familyName": "Melito"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Viet Duc Vu",
+        "givenName": "Viet Duc",
+        "familyName": "Vu"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Afaque R. Memon",
+        "givenName": "Afaque R.",
+        "familyName": "Memon"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Christopher Schlachta",
+        "givenName": "Christopher",
+        "familyName": "Schlachta"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Sandrine De Ribaupierre",
+        "givenName": "Sandrine",
+        "familyName": "De Ribaupierre"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Rajnikant Patel",
+        "givenName": "Rajnikant",
+        "familyName": "Patel"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Roy Eagleson",
+        "givenName": "Roy",
+        "familyName": "Eagleson"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Xiaojun Chen",
+        "givenName": "Xiaojun",
+        "familyName": "Chen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Heinrich Mächler",
+        "givenName": "Heinrich",
+        "familyName": "Mächler"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jan Stefan Kirschke",
+        "givenName": "Jan Stefan",
+        "familyName": "Kirschke"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Ezequiel de la Rosa",
+        "givenName": "Ezequiel",
+        "familyName": "de la Rosa"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Patrick Ferdinand Christ",
+        "givenName": "Patrick Ferdinand",
+        "familyName": "Christ"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hongwei Bran Li",
+        "givenName": "Hongwei Bran",
+        "familyName": "Li"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "David G. Ellis",
+        "givenName": "David G.",
+        "familyName": "Ellis"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Michele R. Aizenberg",
+        "givenName": "Michele R.",
+        "familyName": "Aizenberg"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Sergios Gatidis",
+        "givenName": "Sergios",
+        "familyName": "Gatidis"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Thomas Küstner",
+        "givenName": "Thomas",
+        "familyName": "Küstner"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Nadya Shusharina",
+        "givenName": "Nadya",
+        "familyName": "Shusharina"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Nicholas Heller",
+        "givenName": "Nicholas",
+        "familyName": "Heller"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Vincent Andrearczyk",
+        "givenName": "Vincent",
+        "familyName": "Andrearczyk"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Adrien Depeursinge",
+        "givenName": "Adrien",
+        "familyName": "Depeursinge"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Mathieu Hatt",
+        "givenName": "Mathieu",
+        "familyName": "Hatt"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Anjany Sekuboyina",
+        "givenName": "Anjany",
+        "familyName": "Sekuboyina"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Maximilian T. Löffler",
+        "givenName": "Maximilian T.",
+        "familyName": "Löffler"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hans Liebl",
+        "givenName": "Hans",
+        "familyName": "Liebl"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Reuben Dorent",
+        "givenName": "Reuben",
+        "familyName": "Dorent"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Tom Vercauteren",
+        "givenName": "Tom",
+        "familyName": "Vercauteren"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jonathan Shapey",
+        "givenName": "Jonathan",
+        "familyName": "Shapey"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Aaron Kujawa",
+        "givenName": "Aaron",
+        "familyName": "Kujawa"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Stefan Cornelissen",
+        "givenName": "Stefan",
+        "familyName": "Cornelissen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Patrick Langenhuizen",
+        "givenName": "Patrick",
+        "familyName": "Langenhuizen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Achraf Ben-Hamadou",
+        "givenName": "Achraf",
+        "familyName": "Ben-Hamadou"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Ahmed Rekik",
+        "givenName": "Ahmed",
+        "familyName": "Rekik"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Sergi Pujades",
+        "givenName": "Sergi",
+        "familyName": "Pujades"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Edmond Boyer",
+        "givenName": "Edmond",
+        "familyName": "Boyer"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Federico Bolelli",
+        "givenName": "Federico",
+        "familyName": "Bolelli"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Costantino Grana",
+        "givenName": "Costantino",
+        "familyName": "Grana"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Luca Lumetti",
+        "givenName": "Luca",
+        "familyName": "Lumetti"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hamidreza Salehi",
+        "givenName": "Hamidreza",
+        "familyName": "Salehi"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jun Ma",
+        "givenName": "Jun",
+        "familyName": "Ma"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Yao Zhang",
+        "givenName": "Yao",
+        "familyName": "Zhang"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Ramtin Gharleghi",
+        "givenName": "Ramtin",
+        "familyName": "Gharleghi"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Susann Beier",
+        "givenName": "Susann",
+        "familyName": "Beier"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Arcot Sowmya",
+        "givenName": "Arcot",
+        "familyName": "Sowmya"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Eduardo A. Garza-Villarreal",
+        "givenName": "Eduardo A.",
+        "familyName": "Garza-Villarreal"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Thania Balducci",
+        "givenName": "Thania",
+        "familyName": "Balducci"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Diego Angeles-Valdez",
+        "givenName": "Diego",
+        "familyName": "Angeles-Valdez"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Roberto Souza",
+        "givenName": "Roberto",
+        "familyName": "Souza"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Leticia Rittner",
+        "givenName": "Leticia",
+        "familyName": "Rittner"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Richard Frayne",
+        "givenName": "Richard",
+        "familyName": "Frayne"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Yuanfeng Ji",
+        "givenName": "Yuanfeng",
+        "familyName": "Ji"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Vincenzo Ferrari",
+        "givenName": "Vincenzo",
+        "familyName": "Ferrari"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Soumick Chatterjee",
+        "givenName": "Soumick",
+        "familyName": "Chatterjee"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Florian Dubost",
+        "givenName": "Florian",
+        "familyName": "Dubost"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Stefanie Schreiber",
+        "givenName": "Stefanie",
+        "familyName": "Schreiber"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hendrik Mattern",
+        "givenName": "Hendrik",
+        "familyName": "Mattern"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Oliver Speck",
+        "givenName": "Oliver",
+        "familyName": "Speck"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Daniel Haehn",
+        "givenName": "Daniel",
+        "familyName": "Haehn"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Christoph John",
+        "givenName": "Christoph",
+        "familyName": "John"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Andreas Nürnberger",
+        "givenName": "Andreas",
+        "familyName": "Nürnberger"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "João Pedrosa",
+        "givenName": "João",
+        "familyName": "Pedrosa"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Carlos Ferreira",
+        "givenName": "Carlos",
+        "familyName": "Ferreira"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Guilherme Aresta",
+        "givenName": "Guilherme",
+        "familyName": "Aresta"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "António Cunha",
+        "givenName": "António",
+        "familyName": "Cunha"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Aurélio Campilho",
+        "givenName": "Aurélio",
+        "familyName": "Campilho"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Yannick Suter",
+        "givenName": "Yannick",
+        "familyName": "Suter"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jose Garcia",
+        "givenName": "Jose",
+        "familyName": "Garcia"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Alain Lalande",
+        "givenName": "Alain",
+        "familyName": "Lalande"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Vicky Vandenbossche",
+        "givenName": "Vicky",
+        "familyName": "Vandenbossche"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Aline Van Oevelen",
+        "givenName": "Aline",
+        "familyName": "Van Oevelen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Kate Duquesne",
+        "givenName": "Kate",
+        "familyName": "Duquesne"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hamza Mekhzoum",
+        "givenName": "Hamza",
+        "familyName": "Mekhzoum"
+        , "@id": "https://mekhzoum.github.io/#person", "sameAs": "https://orcid.org/0000-0003-4499-9306"
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jef Vandemeulebroucke",
+        "givenName": "Jef",
+        "familyName": "Vandemeulebroucke"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Emmanuel Audenaert",
+        "givenName": "Emmanuel",
+        "familyName": "Audenaert"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Claudia Krebs",
+        "givenName": "Claudia",
+        "familyName": "Krebs"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Timo van Leeuwen",
+        "givenName": "Timo",
+        "familyName": "van Leeuwen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Evie Vereecke",
+        "givenName": "Evie",
+        "familyName": "Vereecke"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hauke Heidemeyer",
+        "givenName": "Hauke",
+        "familyName": "Heidemeyer"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Rainer Röhrig",
+        "givenName": "Rainer",
+        "familyName": "Röhrig"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Frank Hölzle",
+        "givenName": "Frank",
+        "familyName": "Hölzle"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Vahid Badeli",
+        "givenName": "Vahid",
+        "familyName": "Badeli"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Kathrin Krieger",
+        "givenName": "Kathrin",
+        "familyName": "Krieger"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Matthias Gunzer",
+        "givenName": "Matthias",
+        "familyName": "Gunzer"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jianxu Chen",
+        "givenName": "Jianxu",
+        "familyName": "Chen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Timo van Meegdenburg",
+        "givenName": "Timo",
+        "familyName": "van Meegdenburg"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Amin Dada",
+        "givenName": "Amin",
+        "familyName": "Dada"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Miriam Balzer",
+        "givenName": "Miriam",
+        "familyName": "Balzer"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jana Fragemann",
+        "givenName": "Jana",
+        "familyName": "Fragemann"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Frederic Jonske",
+        "givenName": "Frederic",
+        "familyName": "Jonske"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Moritz Rempe",
+        "givenName": "Moritz",
+        "familyName": "Rempe"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Stanislav Malorodov",
+        "givenName": "Stanislav",
+        "familyName": "Malorodov"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Fin H. Bahnsen",
+        "givenName": "Fin H.",
+        "familyName": "Bahnsen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Constantin Seibold",
+        "givenName": "Constantin",
+        "familyName": "Seibold"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Alexander Jaus",
+        "givenName": "Alexander",
+        "familyName": "Jaus"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Zdravko Marinov",
+        "givenName": "Zdravko",
+        "familyName": "Marinov"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Paul F. Jaeger",
+        "givenName": "Paul F.",
+        "familyName": "Jaeger"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Rainer Stiefelhagen",
+        "givenName": "Rainer",
+        "familyName": "Stiefelhagen"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Ana Sofia Santos",
+        "givenName": "Ana Sofia",
+        "familyName": "Santos"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Mariana Lindo",
+        "givenName": "Mariana",
+        "familyName": "Lindo"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "André Ferreira",
+        "givenName": "André",
+        "familyName": "Ferreira"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Victor Alves",
+        "givenName": "Victor",
+        "familyName": "Alves"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Michael Kamp",
+        "givenName": "Michael",
+        "familyName": "Kamp"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Amr Abourayya",
+        "givenName": "Amr",
+        "familyName": "Abourayya"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Felix Nensa",
+        "givenName": "Felix",
+        "familyName": "Nensa"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Fabian Hörst",
+        "givenName": "Fabian",
+        "familyName": "Hörst"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Alexander Brehmer",
+        "givenName": "Alexander",
+        "familyName": "Brehmer"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Lukas Heine",
+        "givenName": "Lukas",
+        "familyName": "Heine"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Yannik Hanusrichter",
+        "givenName": "Yannik",
+        "familyName": "Hanusrichter"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Martin Weßling",
+        "givenName": "Martin",
+        "familyName": "Weßling"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Marcel Dudda",
+        "givenName": "Marcel",
+        "familyName": "Dudda"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Lars E. Podleska",
+        "givenName": "Lars E.",
+        "familyName": "Podleska"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Matthias A. Fink",
+        "givenName": "Matthias A.",
+        "familyName": "Fink"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Julius Keyl",
+        "givenName": "Julius",
+        "familyName": "Keyl"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Konstantinos Tserpes",
+        "givenName": "Konstantinos",
+        "familyName": "Tserpes"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Moon-Sung Kim",
+        "givenName": "Moon-Sung",
+        "familyName": "Kim"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Shireen Elhabian",
+        "givenName": "Shireen",
+        "familyName": "Elhabian"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Hans Lamecker",
+        "givenName": "Hans",
+        "familyName": "Lamecker"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Dženan Zukić",
+        "givenName": "Dženan",
+        "familyName": "Zukić"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Beatriz Paniagua",
+        "givenName": "Beatriz",
+        "familyName": "Paniagua"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Christian Wachinger",
+        "givenName": "Christian",
+        "familyName": "Wachinger"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Martin Urschler",
+        "givenName": "Martin",
+        "familyName": "Urschler"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Luc Duong",
+        "givenName": "Luc",
+        "familyName": "Duong"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jakob Wasserthal",
+        "givenName": "Jakob",
+        "familyName": "Wasserthal"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Peter F. Hoyer",
+        "givenName": "Peter F.",
+        "familyName": "Hoyer"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Oliver Basu",
+        "givenName": "Oliver",
+        "familyName": "Basu"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Thomas Maal",
+        "givenName": "Thomas",
+        "familyName": "Maal"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Max J. H. Witjes",
+        "givenName": "Max J. H.",
+        "familyName": "Witjes"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Gregor Schiele",
+        "givenName": "Gregor",
+        "familyName": "Schiele"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Ti-chiun Chang",
+        "givenName": "Ti-chiun",
+        "familyName": "Chang"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Seyed-Ahmad Ahmadi",
+        "givenName": "Seyed-Ahmad",
+        "familyName": "Ahmadi"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Ping Luo",
+        "givenName": "Ping",
+        "familyName": "Luo"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Bjoern Menze",
+        "givenName": "Bjoern",
+        "familyName": "Menze"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Mauricio Reyes",
+        "givenName": "Mauricio",
+        "familyName": "Reyes"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Thomas M. Deserno",
+        "givenName": "Thomas M.",
+        "familyName": "Deserno"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Christos Davatzikos",
+        "givenName": "Christos",
+        "familyName": "Davatzikos"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Behrus Puladi",
+        "givenName": "Behrus",
+        "familyName": "Puladi"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Pascal Fua",
+        "givenName": "Pascal",
+        "familyName": "Fua"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Alan L. Yuille",
+        "givenName": "Alan L.",
+        "familyName": "Yuille"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jens Kleesiek",
+        "givenName": "Jens",
+        "familyName": "Kleesiek"
+        
+      },
+    
+      
+      
+      
+      {
+        "@type": "Person",
+        "name": "Jan Egger",
+        "givenName": "Jan",
+        "familyName": "Egger"
+        
+      }
+    
+  ],
+  "identifier": "https://doi.org/10.1515/bmt-2024-0396",
+  "sameAs": "https://doi.org/10.1515/bmt-2024-0396",
+  "publisher": {"@type": "Organization", "name": "De Gruyter"}
+}
+</script>
+
+</head>
+  <body>
+    <a class="skip-link" href="#content" tabindex="0">Skip to content</a>
+    
+      <div class="site-layout interior">
+        <header class="section-rail rail">
+          <a class="site-name" href="/" aria-label="Hamza Mekhzoum, home">Hamza Mekhzoum</a>
+          <nav class="site-nav" aria-label="Primary navigation">
+  <a href="/publications/" aria-current="location">Publications</a>
+  <a href="/news/">Conferences &amp; awards</a>
+  <a href="mailto:hamza.mekhzoum@vub.be">Email<span class="print-only"> · hamza.mekhzoum@vub.be</span></a>
+</nav>
+
+        </header>
+        <main class="column" id="content" tabindex="-1">
+
+<article class="publication-page">
+  <header class="publication-hero">
+    <p class="eyebrow">2025 · Journal article</p>
+    <h1>MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision</h1>
+    
+
+  <details class="author-list">
+    <summary><span>Jianning Li, Zongwei Zhou, Jiancheng Yang, et al.</span> <span class="author-count">All 157 authors</span></summary>
+    <p class="all-names">Jianning Li, Zongwei Zhou, Jiancheng Yang, Antonio Pepe, Christina Gsaxner, Gijs Luijten, Chongyu Qu, Tiezheng Zhang, Xiaoxi Chen, Wenxuan Li, Marek Wodzinski, Paul Friedrich, Kangxian Xie, Yuan Jin, Narmada Ambigapathy, Enrico Nasca, Naida Solak, Gian Marco Melito, Viet Duc Vu, Afaque R. Memon, Christopher Schlachta, Sandrine De Ribaupierre, Rajnikant Patel, Roy Eagleson, Xiaojun Chen, Heinrich Mächler, Jan Stefan Kirschke, Ezequiel de la Rosa, Patrick Ferdinand Christ, Hongwei Bran Li, David G. Ellis, Michele R. Aizenberg, Sergios Gatidis, Thomas Küstner, Nadya Shusharina, Nicholas Heller, Vincent Andrearczyk, Adrien Depeursinge, Mathieu Hatt, Anjany Sekuboyina, Maximilian T. Löffler, Hans Liebl, Reuben Dorent, Tom Vercauteren, Jonathan Shapey, Aaron Kujawa, Stefan Cornelissen, Patrick Langenhuizen, Achraf Ben-Hamadou, Ahmed Rekik, Sergi Pujades, Edmond Boyer, Federico Bolelli, Costantino Grana, Luca Lumetti, Hamidreza Salehi, Jun Ma, Yao Zhang, Ramtin Gharleghi, Susann Beier, Arcot Sowmya, Eduardo A. Garza-Villarreal, Thania Balducci, Diego Angeles-Valdez, Roberto Souza, Leticia Rittner, Richard Frayne, Yuanfeng Ji, Vincenzo Ferrari, Soumick Chatterjee, Florian Dubost, Stefanie Schreiber, Hendrik Mattern, Oliver Speck, Daniel Haehn, Christoph John, Andreas Nürnberger, João Pedrosa, Carlos Ferreira, Guilherme Aresta, António Cunha, Aurélio Campilho, Yannick Suter, Jose Garcia, Alain Lalande, Vicky Vandenbossche, Aline Van Oevelen, Kate Duquesne, <strong>Hamza Mekhzoum</strong>, Jef Vandemeulebroucke, Emmanuel Audenaert, Claudia Krebs, Timo van Leeuwen, Evie Vereecke, Hauke Heidemeyer, Rainer Röhrig, Frank Hölzle, Vahid Badeli, Kathrin Krieger, Matthias Gunzer, Jianxu Chen, Timo van Meegdenburg, Amin Dada, Miriam Balzer, Jana Fragemann, Frederic Jonske, Moritz Rempe, Stanislav Malorodov, Fin H. Bahnsen, Constantin Seibold, Alexander Jaus, Zdravko Marinov, Paul F. Jaeger, Rainer Stiefelhagen, Ana Sofia Santos, Mariana Lindo, André Ferreira, Victor Alves, Michael Kamp, Amr Abourayya, Felix Nensa, Fabian Hörst, Alexander Brehmer, Lukas Heine, Yannik Hanusrichter, Martin Weßling, Marcel Dudda, Lars E. Podleska, Matthias A. Fink, Julius Keyl, Konstantinos Tserpes, Moon-Sung Kim, Shireen Elhabian, Hans Lamecker, Dženan Zukić, Beatriz Paniagua, Christian Wachinger, Martin Urschler, Luc Duong, Jakob Wasserthal, Peter F. Hoyer, Oliver Basu, Thomas Maal, Max J. H. Witjes, Gregor Schiele, Ti-chiun Chang, Seyed-Ahmad Ahmadi, Ping Luo, Bjoern Menze, Mauricio Reyes, Thomas M. Deserno, Christos Davatzikos, Behrus Puladi, Pascal Fua, Alan L. Yuille, Jens Kleesiek, Jan Egger</p>
+  </details>
+
+
+    <p class="venue">Biomedical Engineering / Biomedizinische Technik, 70(1), 71–90</p>
+    
+      <p class="venue">Published online <time datetime="2024-12-30">30 December 2024</time> · In print <time datetime="2025-02-25">25 February 2025</time></p>
+    
+    
+
+
+
+
+  <nav class="resource-links" aria-label="Resources for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision"><a href="https://doi.org/10.1515/bmt-2024-0396" aria-label="DOI for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">DOI</a>
+  
+  
+  
+    
+      
+      
+      <a href="https://arxiv.org/pdf/2308.16139" aria-label="Preprint PDF for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">Preprint PDF</a>
+    
+    <a href="#citation-heading" aria-label="Cite MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">Cite</a>
+    <a href="https://arxiv.org/abs/2308.16139" aria-label="arXiv record for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">arXiv</a>
+    <a href="https://github.com/Jianningli/medshapenet-feedback" aria-label="Code for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">Code</a>
+    <a href="https://medshapenet.ikim.nrw/" aria-label="Dataset for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">Dataset</a></nav>
+
+
+  </header>
+
+  <div class="publication-body">
+    <section aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <p>The shape is commonly used to describe the objects. State-of-the-art algorithms in medical imaging are predominantly diverging from computer vision, where voxel grids, meshes, point clouds, and implicit surface models are used. This is seen from the growing popularity of ShapeNet (51,300 models) and Princeton ModelNet (127,915 models). However, a large collection of anatomical shapes (e.g., bones, organs, vessels) and 3D models of surgical instruments is missing. We present MedShapeNet to translate data-driven vision algorithms to medical applications and to adapt state-of-the-art vision algorithms to medical problems. As a unique feature, we directly model the majority of shapes on the imaging data of real patients. We present use cases in classifying brain tumors, skull reconstructions, multi-class anatomy completion, education, and 3D printing. By now, MedShapeNet includes 23 datasets with more than 100,000 shapes that are paired with annotations (ground truth). Our data is freely accessible via a web interface and a Python application programming interface and can be used for discriminative, reconstructive, and variational benchmarks as well as various applications in virtual, augmented, or mixed reality, and 3D printing. MedShapeNet contains medical shapes from anatomy and surgical instruments and will continue to collect data for benchmarks and applications.</p>
+    </section>
+
+    
+      <figure class="publication-figure">
+        
+          <img
+            src="/assets/img/publication_preview/medshapnet-480.webp"
+            srcset="/assets/img/publication_preview/medshapnet-480.webp 480w, /assets/img/publication_preview/medshapnet-640.webp 640w, /assets/img/publication_preview/medshapnet-800.webp 800w, /assets/img/publication_preview/medshapnet.webp 818w"
+            sizes="(max-width: 43rem) min(calc(100vw - 2rem), 38.25rem), (max-width: 65rem) 57vw, 38.25rem"
+            width="818"
+            height="720"
+            alt="Examples of anatomical shape categories represented in MedShapeNet"
+          >
+        
+        <figcaption>Examples of anatomical shapes and pathological cases represented in MedShapeNet.</figcaption>
+      </figure>
+    
+
+    <section class="publication-citation" aria-labelledby="citation-heading">
+      <h2 id="citation-heading">Citation</h2>
+      <div class="formatted-citation"><span id="li2025medshapenet">Li, J., Zhou, Z., Yang, J., Pepe, A., Gsaxner, C., Luijten, G., Qu, C., Zhang, T., Chen, X., Li, W., Wodzinski, M., Friedrich, P., Xie, K., Jin, Y., Ambigapathy, N., Nasca, E., Solak, N., Melito, G. M., Vu, V. D., … Egger, J. (2025). MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision. <i>Biomedical Engineering / Biomedizinische Technik</i>, <i>70</i>(1), 71–90. https://doi.org/10.1515/bmt-2024-0396</span></div>
+      
+        <details class="bibtex-details">
+          <summary>BibTeX</summary>
+          <pre><code>@article{li2025medshapenet,
+  author = {Li, Jianning and Zhou, Zongwei and Yang, Jiancheng and Pepe, Antonio and Gsaxner, Christina and Luijten, Gijs and Qu, Chongyu and Zhang, Tiezheng and Chen, Xiaoxi and Li, Wenxuan and Wodzinski, Marek and Friedrich, Paul and Xie, Kangxian and Jin, Yuan and Ambigapathy, Narmada and Nasca, Enrico and Solak, Naida and Melito, Gian Marco and Vu, Viet Duc and Memon, Afaque R. and Schlachta, Christopher and De Ribaupierre, Sandrine and Patel, Rajnikant and Eagleson, Roy and Chen, Xiaojun and Mächler, Heinrich and Kirschke, Jan Stefan and de la Rosa, Ezequiel and Christ, Patrick Ferdinand and Li, Hongwei Bran and Ellis, David G. and Aizenberg, Michele R. and Gatidis, Sergios and Küstner, Thomas and Shusharina, Nadya and Heller, Nicholas and Andrearczyk, Vincent and Depeursinge, Adrien and Hatt, Mathieu and Sekuboyina, Anjany and Löffler, Maximilian T. and Liebl, Hans and Dorent, Reuben and Vercauteren, Tom and Shapey, Jonathan and Kujawa, Aaron and Cornelissen, Stefan and Langenhuizen, Patrick and Ben-Hamadou, Achraf and Rekik, Ahmed and Pujades, Sergi and Boyer, Edmond and Bolelli, Federico and Grana, Costantino and Lumetti, Luca and Salehi, Hamidreza and Ma, Jun and Zhang, Yao and Gharleghi, Ramtin and Beier, Susann and Sowmya, Arcot and Garza-Villarreal, Eduardo A. and Balducci, Thania and Angeles-Valdez, Diego and Souza, Roberto and Rittner, Leticia and Frayne, Richard and Ji, Yuanfeng and Ferrari, Vincenzo and Chatterjee, Soumick and Dubost, Florian and Schreiber, Stefanie and Mattern, Hendrik and Speck, Oliver and Haehn, Daniel and John, Christoph and Nürnberger, Andreas and Pedrosa, João and Ferreira, Carlos and Aresta, Guilherme and Cunha, António and Campilho, Aurélio and Suter, Yannick and Garcia, Jose and Lalande, Alain and Vandenbossche, Vicky and Van Oevelen, Aline and Duquesne, Kate and Mekhzoum, Hamza and Vandemeulebroucke, Jef and Audenaert, Emmanuel and Krebs, Claudia and van Leeuwen, Timo and Vereecke, Evie and Heidemeyer, Hauke and Röhrig, Rainer and Hölzle, Frank and Badeli, Vahid and Krieger, Kathrin and Gunzer, Matthias and Chen, Jianxu and van Meegdenburg, Timo and Dada, Amin and Balzer, Miriam and Fragemann, Jana and Jonske, Frederic and Rempe, Moritz and Malorodov, Stanislav and Bahnsen, Fin H. and Seibold, Constantin and Jaus, Alexander and Marinov, Zdravko and Jaeger, Paul F. and Stiefelhagen, Rainer and Santos, Ana Sofia and Lindo, Mariana and Ferreira, André and Alves, Victor and Kamp, Michael and Abourayya, Amr and Nensa, Felix and Hörst, Fabian and Brehmer, Alexander and Heine, Lukas and Hanusrichter, Yannik and Weßling, Martin and Dudda, Marcel and Podleska, Lars E. and Fink, Matthias A. and Keyl, Julius and Tserpes, Konstantinos and Kim, Moon-Sung and Elhabian, Shireen and Lamecker, Hans and Zukić, Dženan and Paniagua, Beatriz and Wachinger, Christian and Urschler, Martin and Duong, Luc and Wasserthal, Jakob and Hoyer, Peter F. and Basu, Oliver and Maal, Thomas and Witjes, Max J. H. and Schiele, Gregor and Chang, Ti-chiun and Ahmadi, Seyed-Ahmad and Luo, Ping and Menze, Bjoern and Reyes, Mauricio and Deserno, Thomas M. and Davatzikos, Christos and Puladi, Behrus and Fua, Pascal and Yuille, Alan L. and Kleesiek, Jens and Egger, Jan},
+  title = {{MedShapeNet} -- a large-scale dataset of {3D} medical shapes for computer vision},
+  journal = {Biomedical Engineering / Biomedizinische Technik},
+  volume = {70},
+  number = {1},
+  pages = {71--90},
+  year = {2025},
+  month = feb,
+  day = {25},
+  publisher = {De Gruyter},
+  issn = {1862-278X},
+  doi = {10.1515/bmt-2024-0396},
+  url = {https://doi.org/10.1515/bmt-2024-0396}
+}
+</code></pre>
+        </details>
+      
+    </section>
+  </div>
+</article>
+</main>
+      </div>
+    
+  </body>
+</html>
