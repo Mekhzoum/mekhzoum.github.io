@@ -93,17 +93,11 @@
   <body>
     <a class="skip-link" href="#content" tabindex="0">Skip to content</a>
     
-      <main class="site-layout home" id="content" tabindex="-1"><header class="profile rail" id="person">
+      <div class="site-layout home"><header class="profile rail" id="person">
   <h1>Hamza Mekhzoum</h1>
   <p class="role">PhD researcher at Vrije Universiteit Brussel.</p>
   <div class="statement"><p>I work in applied mathematics, studying how neural networks learn and how computers measure shape and motion.</p>
 </div>
-  <figure class="portrait">
-    <img src="/assets/img/hamza_profile-480.webp"
-         srcset="/assets/img/hamza_profile-480.webp 480w, /assets/img/hamza_profile-800.webp 800w"
-         sizes="(max-width: 43rem) min(calc(80vw - 1.6rem), 20rem), clamp(17rem, 36vw, 20.3rem)"
-         width="800" height="800" alt="Portrait of Hamza Mekhzoum" fetchpriority="high">
-  </figure>
   <nav class="site-nav" aria-label="Primary navigation">
   <div>
     <a href="/publications/">Publications</a>
@@ -115,9 +109,15 @@
   </div>
 </nav>
 
+  <figure class="portrait">
+    <img src="/assets/img/hamza_profile-480.webp"
+         srcset="/assets/img/hamza_profile-480.webp 480w, /assets/img/hamza_profile-800.webp 800w"
+         sizes="(min-width: 56rem) clamp(17rem, 36vw, 20.3rem), (orientation: portrait) and (max-width: 43rem) min(calc(80vw - 1.6rem), 20rem), (min-width: 34rem) min(32vw, 17.5rem), min(calc(80vw - 1.6rem), 20rem)"
+         width="800" height="800" alt="Portrait of Hamza Mekhzoum" fetchpriority="high">
+  </figure>
 </header>
 
-<section class="selected column" aria-labelledby="selected-papers">
+<main class="selected column" id="content" tabindex="-1" aria-labelledby="selected-papers">
   <h2 id="selected-papers">Selected papers</h2>
   <ul class="paper-list" role="list">
     
@@ -138,7 +138,11 @@
 
 
 
-  <span class="record-links"><a href="https://openreview.net/forum?id=0fyjoOFW9k" aria-label="OpenReview record for Learning Rate Transfer via Uniform Convergence in Smooth Nonlinear μP MLPs">OpenReview</a></span>
+
+
+  
+    <span class="record-links"><a href="https://openreview.net/forum?id=0fyjoOFW9k" aria-label="OpenReview record for Learning Rate Transfer via Uniform Convergence in Smooth Nonlinear μP MLPs">OpenReview</a></span>
+  
 
 
   </p>
@@ -164,7 +168,11 @@
 
 
 
-  <span class="record-links"><a href="https://workshops.ap-lab.ca/aecai2026/program/" aria-label="Workshop program for In-room calibration of a time-of-flight sensor using surface reconstruction for augmented reality-guided surgery">Program</a></span>
+
+
+  
+    <span class="record-links"><a href="https://workshops.ap-lab.ca/aecai2026/program/" aria-label="Workshop program for In-room calibration of a time-of-flight sensor using surface reconstruction for augmented reality-guided surgery">Program</a></span>
+  
 
 
   </p>
@@ -181,8 +189,8 @@
   
 
   <details class="author-list">
-    <summary><span>Jianning Li, Zongwei Zhou, Jiancheng Yang, et al.</span> <span class="author-count">All 157 authors</span></summary>
-    <p class="all-names">Jianning Li, Zongwei Zhou, Jiancheng Yang, Antonio Pepe, Christina Gsaxner, Gijs Luijten, Chongyu Qu, Tiezheng Zhang, Xiaoxi Chen, Wenxuan Li, Marek Wodzinski, Paul Friedrich, Kangxian Xie, Yuan Jin, Narmada Ambigapathy, Enrico Nasca, Naida Solak, Gian Marco Melito, Viet Duc Vu, Afaque R. Memon, Christopher Schlachta, Sandrine De Ribaupierre, Rajnikant Patel, Roy Eagleson, Xiaojun Chen, Heinrich Mächler, Jan Stefan Kirschke, Ezequiel de la Rosa, Patrick Ferdinand Christ, Hongwei Bran Li, David G. Ellis, Michele R. Aizenberg, Sergios Gatidis, Thomas Küstner, Nadya Shusharina, Nicholas Heller, Vincent Andrearczyk, Adrien Depeursinge, Mathieu Hatt, Anjany Sekuboyina, Maximilian T. Löffler, Hans Liebl, Reuben Dorent, Tom Vercauteren, Jonathan Shapey, Aaron Kujawa, Stefan Cornelissen, Patrick Langenhuizen, Achraf Ben-Hamadou, Ahmed Rekik, Sergi Pujades, Edmond Boyer, Federico Bolelli, Costantino Grana, Luca Lumetti, Hamidreza Salehi, Jun Ma, Yao Zhang, Ramtin Gharleghi, Susann Beier, Arcot Sowmya, Eduardo A. Garza-Villarreal, Thania Balducci, Diego Angeles-Valdez, Roberto Souza, Leticia Rittner, Richard Frayne, Yuanfeng Ji, Vincenzo Ferrari, Soumick Chatterjee, Florian Dubost, Stefanie Schreiber, Hendrik Mattern, Oliver Speck, Daniel Haehn, Christoph John, Andreas Nürnberger, João Pedrosa, Carlos Ferreira, Guilherme Aresta, António Cunha, Aurélio Campilho, Yannick Suter, Jose Garcia, Alain Lalande, Vicky Vandenbossche, Aline Van Oevelen, Kate Duquesne, <strong>Hamza Mekhzoum</strong>, Jef Vandemeulebroucke, Emmanuel Audenaert, Claudia Krebs, Timo van Leeuwen, Evie Vereecke, Hauke Heidemeyer, Rainer Röhrig, Frank Hölzle, Vahid Badeli, Kathrin Krieger, Matthias Gunzer, Jianxu Chen, Timo van Meegdenburg, Amin Dada, Miriam Balzer, Jana Fragemann, Frederic Jonske, Moritz Rempe, Stanislav Malorodov, Fin H. Bahnsen, Constantin Seibold, Alexander Jaus, Zdravko Marinov, Paul F. Jaeger, Rainer Stiefelhagen, Ana Sofia Santos, Mariana Lindo, André Ferreira, Victor Alves, Michael Kamp, Amr Abourayya, Felix Nensa, Fabian Hörst, Alexander Brehmer, Lukas Heine, Yannik Hanusrichter, Martin Weßling, Marcel Dudda, Lars E. Podleska, Matthias A. Fink, Julius Keyl, Konstantinos Tserpes, Moon-Sung Kim, Shireen Elhabian, Hans Lamecker, Dženan Zukić, Beatriz Paniagua, Christian Wachinger, Martin Urschler, Luc Duong, Jakob Wasserthal, Peter F. Hoyer, Oliver Basu, Thomas Maal, Max J. H. Witjes, Gregor Schiele, Ti-chiun Chang, Seyed-Ahmad Ahmadi, Ping Luo, Bjoern Menze, Mauricio Reyes, Thomas M. Deserno, Christos Davatzikos, Behrus Puladi, Pascal Fua, Alan L. Yuille, Jens Kleesiek, Jan Egger</p>
+    <summary><span>Jianning Li, Zongwei Zhou, Jiancheng Yang, et al.</span> <span class="author-count"><span class="show-authors">All 157 authors</span><span class="hide-authors">Hide author list</span></span></summary>
+    <ol class="all-names"><li>Jianning Li</li><li>Zongwei Zhou</li><li>Jiancheng Yang</li><li>Antonio Pepe</li><li>Christina Gsaxner</li><li>Gijs Luijten</li><li>Chongyu Qu</li><li>Tiezheng Zhang</li><li>Xiaoxi Chen</li><li>Wenxuan Li</li><li>Marek Wodzinski</li><li>Paul Friedrich</li><li>Kangxian Xie</li><li>Yuan Jin</li><li>Narmada Ambigapathy</li><li>Enrico Nasca</li><li>Naida Solak</li><li>Gian Marco Melito</li><li>Viet Duc Vu</li><li>Afaque R. Memon</li><li>Christopher Schlachta</li><li>Sandrine De Ribaupierre</li><li>Rajnikant Patel</li><li>Roy Eagleson</li><li>Xiaojun Chen</li><li>Heinrich Mächler</li><li>Jan Stefan Kirschke</li><li>Ezequiel de la Rosa</li><li>Patrick Ferdinand Christ</li><li>Hongwei Bran Li</li><li>David G. Ellis</li><li>Michele R. Aizenberg</li><li>Sergios Gatidis</li><li>Thomas Küstner</li><li>Nadya Shusharina</li><li>Nicholas Heller</li><li>Vincent Andrearczyk</li><li>Adrien Depeursinge</li><li>Mathieu Hatt</li><li>Anjany Sekuboyina</li><li>Maximilian T. Löffler</li><li>Hans Liebl</li><li>Reuben Dorent</li><li>Tom Vercauteren</li><li>Jonathan Shapey</li><li>Aaron Kujawa</li><li>Stefan Cornelissen</li><li>Patrick Langenhuizen</li><li>Achraf Ben-Hamadou</li><li>Ahmed Rekik</li><li>Sergi Pujades</li><li>Edmond Boyer</li><li>Federico Bolelli</li><li>Costantino Grana</li><li>Luca Lumetti</li><li>Hamidreza Salehi</li><li>Jun Ma</li><li>Yao Zhang</li><li>Ramtin Gharleghi</li><li>Susann Beier</li><li>Arcot Sowmya</li><li>Eduardo A. Garza-Villarreal</li><li>Thania Balducci</li><li>Diego Angeles-Valdez</li><li>Roberto Souza</li><li>Leticia Rittner</li><li>Richard Frayne</li><li>Yuanfeng Ji</li><li>Vincenzo Ferrari</li><li>Soumick Chatterjee</li><li>Florian Dubost</li><li>Stefanie Schreiber</li><li>Hendrik Mattern</li><li>Oliver Speck</li><li>Daniel Haehn</li><li>Christoph John</li><li>Andreas Nürnberger</li><li>João Pedrosa</li><li>Carlos Ferreira</li><li>Guilherme Aresta</li><li>António Cunha</li><li>Aurélio Campilho</li><li>Yannick Suter</li><li>Jose Garcia</li><li>Alain Lalande</li><li>Vicky Vandenbossche</li><li>Aline Van Oevelen</li><li>Kate Duquesne</li><li><strong>Hamza Mekhzoum</strong></li><li>Jef Vandemeulebroucke</li><li>Emmanuel Audenaert</li><li>Claudia Krebs</li><li>Timo van Leeuwen</li><li>Evie Vereecke</li><li>Hauke Heidemeyer</li><li>Rainer Röhrig</li><li>Frank Hölzle</li><li>Vahid Badeli</li><li>Kathrin Krieger</li><li>Matthias Gunzer</li><li>Jianxu Chen</li><li>Timo van Meegdenburg</li><li>Amin Dada</li><li>Miriam Balzer</li><li>Jana Fragemann</li><li>Frederic Jonske</li><li>Moritz Rempe</li><li>Stanislav Malorodov</li><li>Fin H. Bahnsen</li><li>Constantin Seibold</li><li>Alexander Jaus</li><li>Zdravko Marinov</li><li>Paul F. Jaeger</li><li>Rainer Stiefelhagen</li><li>Ana Sofia Santos</li><li>Mariana Lindo</li><li>André Ferreira</li><li>Victor Alves</li><li>Michael Kamp</li><li>Amr Abourayya</li><li>Felix Nensa</li><li>Fabian Hörst</li><li>Alexander Brehmer</li><li>Lukas Heine</li><li>Yannik Hanusrichter</li><li>Martin Weßling</li><li>Marcel Dudda</li><li>Lars E. Podleska</li><li>Matthias A. Fink</li><li>Julius Keyl</li><li>Konstantinos Tserpes</li><li>Moon-Sung Kim</li><li>Shireen Elhabian</li><li>Hans Lamecker</li><li>Dženan Zukić</li><li>Beatriz Paniagua</li><li>Christian Wachinger</li><li>Martin Urschler</li><li>Luc Duong</li><li>Jakob Wasserthal</li><li>Peter F. Hoyer</li><li>Oliver Basu</li><li>Thomas Maal</li><li>Max J. H. Witjes</li><li>Gregor Schiele</li><li>Ti-chiun Chang</li><li>Seyed-Ahmad Ahmadi</li><li>Ping Luo</li><li>Bjoern Menze</li><li>Mauricio Reyes</li><li>Thomas M. Deserno</li><li>Christos Davatzikos</li><li>Behrus Puladi</li><li>Pascal Fua</li><li>Alan L. Yuille</li><li>Jens Kleesiek</li><li>Jan Egger</li></ol>
   </details>
 
 
@@ -193,7 +201,11 @@
 
 
 
-  <span class="record-links"><a href="https://doi.org/10.1515/bmt-2024-0396" aria-label="DOI for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">DOI</a></span>
+
+
+  
+    <span class="record-links"><a href="https://doi.org/10.1515/bmt-2024-0396" aria-label="DOI for MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision">DOI</a></span>
+  
 
 
   </p>
@@ -203,8 +215,8 @@
       
     
   </ul>
-</section>
 </main>
+</div>
     
   </body>
 </html>
