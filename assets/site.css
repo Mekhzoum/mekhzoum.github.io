@@ -64,13 +64,11 @@ img { display: block; max-width: 100%; height: auto; }
 .portrait { width: min(100%, 20.3rem); margin: 1.22rem 0 .9rem; }
 .portrait img { width: 100%; }
 .site-nav, .resource-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: .25rem 1.05rem;
   font: .9rem/1.5 var(--sans);
   color: var(--muted);
 }
+.site-nav { display: grid; row-gap: .25rem; }
+.site-nav > div, .resource-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.05rem; }
 .site-nav a, .resource-links a { display: inline-flex; align-items: center; min-height: 1.65rem; }
 .site-nav a { text-decoration-color: var(--rule); }
 .site-nav a:hover, .site-nav a[aria-current] { color: var(--accent); text-decoration-color: currentColor; }
@@ -119,7 +117,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 .interior { grid-template-columns: clamp(11rem, 20vw, 16rem) minmax(0, 1fr); }
 .site-name { display: block; font: 400 clamp(2.5rem, 4vw, 3.55rem)/.98 var(--display); letter-spacing: -.022em; }
-.section-rail .site-nav { margin-top: 1rem; flex-direction: column; align-items: flex-start; }
+.section-rail .site-nav { margin-top: 1rem; }
 .page-header, .publication-hero { margin-bottom: 1.45rem; }
 .interior h1 { font: 400 clamp(2.5rem, 4.5vw, 3.8rem)/1.01 var(--display); letter-spacing: -.015em; }
 .eyebrow, .news-list time { color: var(--muted); font: .92rem/1.5 var(--sans); }
@@ -145,6 +143,9 @@ img { display: block; max-width: 100%; height: auto; }
 pre { margin-top: .4rem; padding: .7rem; border: 1px solid var(--rule); white-space: pre-wrap; overflow-wrap: anywhere; }
 pre code { font: .88rem/1.5 var(--mono); }
 
+@media (min-width: 43.001rem) {
+  .section-rail .site-nav > div { flex-direction: column; align-items: flex-start; }
+}
 @media (min-width: 43.001rem) and (min-height: 48rem) {
   .rail { position: sticky; top: 1.5rem; }
 }
@@ -153,7 +154,7 @@ pre code { font: .88rem/1.5 var(--mono); }
   .column { border-left: 0; padding-left: 0; margin-top: 1.2rem; }
   .portrait { width: min(80%, 20rem); margin: 1rem auto .7rem; }
   .site-name { font-size: 2.3rem; }
-  .section-rail .site-nav { flex-direction: row; gap: .2rem 1rem; margin-top: .55rem; }
+  .section-rail .site-nav { margin-top: .55rem; }
   .interior .column { border-top: 1px solid var(--rule); padding-top: 1.12rem; }
 }
 @media (any-pointer: coarse) {
